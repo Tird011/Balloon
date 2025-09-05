@@ -1,0 +1,17 @@
+C:\Users\Tird\source\repos\Bagoons\Bagoons\bin\Debug\net9.0-windows\Bagoons.exe
+C:\Users\Tird\source\repos\Bagoons\Bagoons\bin\Debug\net9.0-windows\Bagoons.deps.json
+C:\Users\Tird\source\repos\Bagoons\Bagoons\bin\Debug\net9.0-windows\Bagoons.runtimeconfig.json
+C:\Users\Tird\source\repos\Bagoons\Bagoons\bin\Debug\net9.0-windows\Bagoons.dll
+C:\Users\Tird\source\repos\Bagoons\Bagoons\bin\Debug\net9.0-windows\Bagoons.pdb
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.Form1.resources
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.Properties.Resources.resources
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.csproj.GenerateResource.cache
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.AssemblyInfoInputs.cache
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.AssemblyInfo.cs
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.csproj.CoreCompileInputs.cache
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.dll
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\refint\Bagoons.dll
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.pdb
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\Bagoons.genruntimeconfig.cache
+C:\Users\Tird\source\repos\Bagoons\Bagoons\obj\Debug\net9.0-windows\ref\Bagoons.dll
